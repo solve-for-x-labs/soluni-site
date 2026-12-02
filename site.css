@@ -248,3 +248,10 @@ dl.state dd{margin:0}
 .rows .cs span{font-size:13px;opacity:.6}
 @media (max-width:640px){.rows .cf>div{grid-template-columns:minmax(0,1fr);gap:2px}.rows .cs img{height:320px}}
 .rows .bd p{margin:0}
+
+/* 12-02 3D 작업 현황판 */
+.b3d{margin:28px 0 0}.b3d figcaption{font-size:14px;opacity:.8;margin-bottom:10px}
+.b3d iframe{display:block;width:100%;height:clamp(520px,74svh,780px);border:0;border-radius:8px;background:#0b1220}
+.b3n{margin:10px 0 0;font-size:14px;line-height:1.6;opacity:.85}.b3n a{color:inherit;font-weight:650}
+.b3p{display:block;margin:14px 0;text-decoration:none;color:inherit}.b3p img{display:block;width:100%;height:auto;border-radius:8px}
+.b3p span{display:inline-block;margin-top:8px;font-weight:650;text-decoration:underline;text-underline-offset:4px}
