@@ -293,3 +293,30 @@ dl.state dd{margin:0}
 .svr{display:flex;flex-wrap:wrap;gap:10px 20px;margin:6vh 0 0;padding-top:3vh;border-top:1px solid rgba(0,0,0,.15);font-size:15px}.svr span{opacity:.6}.svr a{display:inline-flex;min-height:28px;align-items:center}
 .svl{margin:3vh 0 0;font-size:15px;opacity:.85}.svl a{color:inherit}
 @media (max-width:700px){.svc .svp{grid-template-columns:1fr;gap:18px}}
+/* 업무 앱 제품 쪽 (WEB-4b, 12-05) — 지금 사이트 /products/<slug>와 같은 내용. 색은 먹·종이만(포인트 색은 WEB-7에서 회사 보라로) */
+.pd .pone{font-size:clamp(1.3rem,2.2vw,2.1rem);font-weight:650;letter-spacing:-.03em;margin:3vh 0 0}
+.pacts{display:flex;flex-wrap:wrap;gap:12px;margin:5vh 0 0}
+.pbtn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#F4F1EA;color:#111;font-weight:650;font-size:16px;text-decoration:none}
+.pbtn.ghost{background:none;color:#F4F1EA;border:1px solid rgba(244,241,234,.45)}
+.psec{margin-top:10vh;border-top:1px solid rgba(244,241,234,.22);padding-top:4vh}
+.psec h2{font-weight:600;font-size:clamp(1.8rem,3.6vw,3.6rem);letter-spacing:-.04em;line-height:1.1;margin:0 0 3vh}
+.pnote{font-size:14px;opacity:.65;margin:0 0 3vh}
+.pvid{display:block;width:100%;max-width:1100px;border-radius:14px;background:#000;margin-bottom:2vh}
+.pflow{font-size:clamp(1.15rem,1.7vw,1.6rem);font-weight:600;letter-spacing:-.02em;margin:0 0 4vh;max-width:40em}
+.pflows{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3vh 4vw;counter-reset:pf}
+.pflows li{counter-increment:pf;border-top:1px solid rgba(244,241,234,.15);padding-top:2vh}
+.pflows li b{display:block;font-size:18px;margin-bottom:8px}.pflows li b::before{content:counter(pf,decimal-leading-zero) "  ";opacity:.5;font-weight:500}
+.pflows li span{font-size:16px;opacity:.82;line-height:1.7}
+.pshots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3vh 2vw;align-items:start}
+.pshots figure{margin:0}.pshots .pw{grid-column:span 3}.pshots .pm{grid-column:span 2}
+.pshots img{display:block;width:100%;height:auto;border-radius:10px;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.pshots .pm img{border-radius:22px;max-width:320px}
+.pshots figcaption{font-size:15px;opacity:.82;margin-top:12px;line-height:1.6}.pshots figcaption b{opacity:1;margin-right:4px}
+.proles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw;margin:0}
+.proles dt{font-size:18px;font-weight:650;margin-bottom:8px}.proles dd{margin:0;font-size:16px;opacity:.82;line-height:1.7}
+.two2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4vw}
+.two2 ul,.pd .psec>ul{margin:0;padding-left:1.2em;font-size:17px;line-height:1.9;opacity:.88}
+.ptxt{font-size:17px;max-width:44em;opacity:.85;margin:0}
+.pbound{margin:8vh 0 0;padding:2.4vh 2vw;border:1px solid rgba(244,241,234,.25);border-radius:10px;font-size:15px;opacity:.8;max-width:56em}
+.pd .svr{border-top-color:rgba(244,241,234,.18)}
+@media (max-width:700px){.pshots{grid-template-columns:1fr}.pshots .pw,.pshots .pm{grid-column:auto}.pflows,.proles,.two2{grid-template-columns:1fr}.pbtn{flex:1 1 auto;justify-content:center}}
