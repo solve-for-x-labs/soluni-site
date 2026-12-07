@@ -1,6 +1,8 @@
 /* XR 장 7판 (12-03 사장님: 메타 웹앱을 앱처럼 인터랙티브하게, 실제 스마트글래스 서비스가 되는 것이 보이게).
-   한 벌의 원본: 지금 사이트(Next)와 새 사이트(build.py)가 같은 파일을 쓴다. */
-.xr7 { --ink: #f5f3ee; --dim: rgba(245, 243, 238, 0.62); --line: rgba(245, 243, 238, 0.16); --acc: #5cc8ff; --pass: #46d483; --fail: #ff7a66;
+   한 벌의 원본: 지금 사이트(Next)와 새 사이트(build.py)가 같은 파일을 쓴다.
+   강조색(12-07 관제 검수): 회사 보라 #9C42F5. 검은 바탕(#07080a)에서 4.3:1이라 큰 글자·점에만 쓰고,
+   작은 글씨(13px 안팎)는 밝은 보라 #C7A2FF(9.6:1, 새 사이트 첫 화면·영어판과 같음). */
+.xr7 { --ink: #f5f3ee; --dim: rgba(245, 243, 238, 0.62); --line: rgba(245, 243, 238, 0.16); --acc: #9C42F5; --acc-t: #C7A2FF; --pass: #46d483; --fail: #ff7a66;
   background: #07080a; color: var(--ink); position: relative; overflow: hidden; font-feature-settings: "ss01"; }
 .xr7 * { box-sizing: border-box; }
 .xr7 a { color: inherit; }
@@ -8,12 +10,12 @@
 .xr7-row { display: flex; justify-content: space-between; gap: 16px; font-size: 13px; letter-spacing: 0.04em; color: var(--dim); padding: clamp(56px, 9vw, 112px) 0 22px; border-bottom: 1px solid var(--line); }
 .xr7-row b { color: var(--ink); font-weight: 600; }
 .xr7-live { display: inline-flex; align-items: center; gap: 8px; }
-.xr7-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 4px rgba(92, 200, 255, 0.18); animation: xr7-pulse 2.4s ease-in-out infinite; }
-@keyframes xr7-pulse { 50% { box-shadow: 0 0 0 9px rgba(92, 200, 255, 0); } }
+.xr7-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 4px rgba(156, 66, 245, 0.28); animation: xr7-pulse 2.4s ease-in-out infinite; }
+@keyframes xr7-pulse { 50% { box-shadow: 0 0 0 9px rgba(156, 66, 245, 0); } }
 
 /* 1. 첫 장면: 큰 글자 + 사진 */
 .xr7-hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: end; padding: clamp(36px, 6vw, 80px) 0 clamp(40px, 6vw, 88px); }
-.xr7-kick { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--acc); margin: 0 0 18px; }
+.xr7-kick { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--acc-t); margin: 0 0 18px; }
 .xr7-h { font-size: clamp(44px, 7.4vw, 112px); line-height: 0.98; letter-spacing: -0.035em; font-weight: 800; margin: 0; }
 .xr7-h em { font-style: normal; color: var(--acc); }
 .xr7-lead { font-size: clamp(17px, 1.5vw, 21px); line-height: 1.6; color: var(--dim); margin: 26px 0 0; max-width: 34em; }
@@ -62,7 +64,7 @@
 .xr7-auto i { width: 6px; height: 6px; border-radius: 50%; background: var(--pass); }
 .xr7-auto.off i { background: #888; }
 .xr7-open { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 18px 0 0; padding: 14px 18px; border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; background: rgba(255,255,255,0.04); }
-.xr7-open span { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--acc); }
+.xr7-open span { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--acc-t); }
 .xr7-open a { font-size: 15px; font-weight: 600; color: #fff; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,0.35); word-break: break-all; }
 .xr7-open a:hover { text-decoration-color: #fff; }
 .xr7-open small { flex-basis: 100%; font-size: 12.5px; color: rgba(245,243,238,0.62); }
@@ -87,7 +89,7 @@
 .xr7-devs figcaption { padding: 18px 20px 20px; display: grid; gap: 6px; }
 .xr7-devs figcaption b { font-size: 18px; }
 .xr7-devs figcaption span { font-size: 14px; line-height: 1.5; color: var(--dim); }
-.xr7-devs figcaption small { font-size: 12.5px; color: var(--acc); }
+.xr7-devs figcaption small { font-size: 12.5px; color: var(--acc-t); }
 
 /* 5. 문의 */
 .xr7-cta { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding: clamp(44px, 6vw, 80px) 0 clamp(56px, 8vw, 112px); }
@@ -98,6 +100,8 @@
 .xr7-tm { font-size: 11.5px; color: rgba(245,243,238,0.4); padding-bottom: 28px; margin: 0; }
 
 @media (max-width: 860px) {
+  .xr7-row { flex-direction: column; gap: 6px; word-break: keep-all; }
+  .xr7-row > span { white-space: nowrap; }
   .xr7-hero { grid-template-columns: 1fr; }
   .xr7-photo { aspect-ratio: 4 / 3; order: -1; }
   .xr7-stage { aspect-ratio: 3 / 4.3; border-radius: 20px; }
