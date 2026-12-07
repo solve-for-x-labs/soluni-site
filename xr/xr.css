@@ -47,7 +47,7 @@
 .xr7-hud::before { content: ""; position: absolute; inset: -18%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,0.78), rgba(0,0,0,0.6) 58%, transparent); filter: blur(8px); z-index: -1; }
 .xr7-hud iframe { position: absolute; left: 0; top: 0; width: 600px; height: 600px; border: 0; transform-origin: 0 0; background: transparent; color-scheme: dark; opacity: 0; transition: opacity 0.6s ease 0.2s, filter 0.6s; }
 .xr7.on .xr7-hud iframe.ready { opacity: 1; }
-.xr7-hud .scan { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(92,200,255,0.35), transparent); height: 22%; opacity: 0; }
+.xr7-hud .scan { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(199,162,255,0.35), transparent); height: 22%; opacity: 0; }
 .xr7-hud.boot .scan { animation: xr7-scan 0.9s ease-out; }
 @keyframes xr7-scan { 0% { top: -20%; opacity: 1; } 100% { top: 100%; opacity: 0; } }
 .xr7-lenslab { position: absolute; z-index: 3; left: 0; right: 0; top: calc(100% + 10px); text-align: center; font-size: 11px; letter-spacing: 0.08em; color: rgba(255,255,255,0.6); }
@@ -58,7 +58,7 @@
 .xr7-pad button { appearance: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); background: rgba(10,12,14,0.55); color: #fff; font-size: 16px; cursor: pointer; backdrop-filter: blur(8px); display: grid; place-items: center; transition: background 0.2s, transform 0.15s; }
 .xr7-pad button:hover { background: rgba(255,255,255,0.18); }
 .xr7-pad button:active { transform: scale(0.92); }
-.xr7-pad button.ok { width: 52px; height: 52px; background: rgba(92,200,255,0.25); border-color: rgba(92,200,255,0.7); }
+.xr7-pad button.ok { width: 52px; height: 52px; background: rgba(156,66,245,0.32); border-color: rgba(199,162,255,0.75); }
 .xr7-pad span { font-size: 12px; color: rgba(255,255,255,0.75); margin-left: 6px; line-height: 1.35; }
 .xr7-auto { appearance: none; border: 0; background: none; cursor: pointer; font: inherit; position: absolute; z-index: 4; right: 4%; top: 7%; font-size: 12px; color: rgba(255,255,255,0.7); display: inline-flex; gap: 8px; align-items: center; }
 .xr7-auto i { width: 6px; height: 6px; border-radius: 50%; background: var(--pass); }
